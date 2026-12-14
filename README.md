@@ -143,12 +143,13 @@ Provides historical sales comparison and time-based performance analysis.
 The project includes three interactive Power BI report pages.
 
 ### Page 1 – Mobile Sales Dashboard
-
+https://github.com/Surabhi-2001/Mobile_Sales_Dashboard/blob/main/powerBi_Dashboard.png
 
 ### Page 2 – MTD Report
-
+https://github.com/Surabhi-2001/Mobile_Sales_Dashboard/blob/main/PowerBi_MTD_Report.png
 
 ### Page 3 – Same Period Last Year
+https://github.com/Surabhi-2001/Mobile_Sales_Dashboard/blob/main/PowerBi_Sameperiodlastyear.png
 
 
 
